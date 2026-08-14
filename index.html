@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>notepad</title>
+</head>
+<style type="text/css">
+ol,ul{
+display:block;
+list-style-type:none;
+margin:3px;
+}
+</style><body>
+<div>&lt;!DOCTYPE html&gt;<br>
+&lt;html lang="zh-CN"&gt;<br>
+&lt;head&gt;<br>
+&lt;meta charset="UTF-8"&gt;<br>
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;<br>
+&lt;title&gt;AI Pocket Phone&lt;/title&gt;<br>
+<br>
+&lt;link rel="stylesheet" href="style.css"&gt;<br>
+<br>
+&lt;/head&gt;<br>
+<br>
+&lt;body&gt;<br>
+<br>
+<br>
+&lt;div class="phone"&gt;<br>
+<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="status"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;span id="time"&gt;12:00&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;span&gt;&#9673; 100%&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="screen"&gt;<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="wallpaper"&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="app-grid"&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="app" onclick="openApp('chat')"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#128172;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#32842;&#22825;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="app" onclick="openApp('world')"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#127759;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#19990;&#30028;&#35266;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="app" onclick="openApp('wechat')"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#128994;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#24494;&#20449;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="app" onclick="openApp('api')"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#129504;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;API&#33041;&#31471;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="app" onclick="openApp('theme')"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#127872;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#32654;&#21270;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="app" onclick="openApp('forum')"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#128420;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#35770;&#22363;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="app" onclick="openApp('social')"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#127760;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#31038;&#20132;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="app" onclick="openApp('secret')"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#128374;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#26263;&#22495;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div id="window" class="window"&gt;<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="top"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;button onclick="closeApp()"&gt;&#8592;&lt;/button&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;span id="title"&gt;&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div id="content"&gt;&lt;/div&gt;<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+<br>
+<br>
+&lt;/div&gt;<br>
+<br>
+<br>
+<br>
+&lt;script src="app.js"&gt;&lt;/script&gt;<br>
+<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;<br>
+*{<br>
+&nbsp;&nbsp;&nbsp; box-sizing:border-box;<br>
+}<br>
+<br>
+<br>
+body{<br>
+<br>
+&nbsp;&nbsp;&nbsp; margin:0;<br>
+&nbsp;&nbsp;&nbsp; height:100vh;<br>
+<br>
+&nbsp;&nbsp;&nbsp; display:flex;<br>
+&nbsp;&nbsp;&nbsp; justify-content:center;<br>
+&nbsp;&nbsp;&nbsp; align-items:center;<br>
+<br>
+&nbsp;&nbsp;&nbsp; background:#111;<br>
+<br>
+&nbsp;&nbsp;&nbsp; font-family:<br>
+&nbsp;&nbsp;&nbsp; "PingFang SC",<br>
+&nbsp;&nbsp;&nbsp; Arial;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+.phone{<br>
+<br>
+&nbsp;&nbsp;&nbsp; width:360px;<br>
+&nbsp;&nbsp;&nbsp; height:720px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; background:#000;<br>
+<br>
+&nbsp;&nbsp;&nbsp; border-radius:45px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; padding:12px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; box-shadow:<br>
+&nbsp;&nbsp;&nbsp; 0 0 50px #000;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+.screen{<br>
+<br>
+&nbsp;&nbsp;&nbsp; width:100%;<br>
+&nbsp;&nbsp;&nbsp; height:100%;<br>
+<br>
+&nbsp;&nbsp;&nbsp; overflow:hidden;<br>
+<br>
+&nbsp;&nbsp;&nbsp; border-radius:35px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; background:white;<br>
+<br>
+&nbsp;&nbsp;&nbsp; position:relative;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+.status{<br>
+<br>
+&nbsp;&nbsp;&nbsp; position:absolute;<br>
+<br>
+&nbsp;&nbsp;&nbsp; top:18px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; left:35px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; right:35px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; z-index:10;<br>
+<br>
+&nbsp;&nbsp;&nbsp; display:flex;<br>
+<br>
+&nbsp;&nbsp;&nbsp; justify-content:space-between;<br>
+<br>
+&nbsp;&nbsp;&nbsp; color:white;<br>
+<br>
+&nbsp;&nbsp;&nbsp; font-size:13px;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+.wallpaper{<br>
+<br>
+&nbsp;&nbsp;&nbsp; height:100%;<br>
+<br>
+&nbsp;&nbsp;&nbsp; background:<br>
+<br>
+&nbsp;&nbsp;&nbsp; linear-gradient(<br>
+&nbsp;&nbsp;&nbsp; 135deg,<br>
+&nbsp;&nbsp;&nbsp; #ffffff,<br>
+&nbsp;&nbsp;&nbsp; #dddddd<br>
+&nbsp;&nbsp;&nbsp; );<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+.app-grid{<br>
+<br>
+&nbsp;&nbsp;&nbsp; padding:80px 25px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; display:grid;<br>
+<br>
+&nbsp;&nbsp;&nbsp; grid-template-columns:<br>
+&nbsp;&nbsp;&nbsp; repeat(4,1fr);<br>
+<br>
+&nbsp;&nbsp;&nbsp; gap:25px;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+.app{<br>
+<br>
+&nbsp;&nbsp;&nbsp; text-align:center;<br>
+<br>
+&nbsp;&nbsp;&nbsp; font-size:30px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; cursor:pointer;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+.app p{<br>
+<br>
+&nbsp;&nbsp;&nbsp; font-size:12px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; margin-top:5px;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+.window{<br>
+<br>
+&nbsp;&nbsp;&nbsp; position:absolute;<br>
+<br>
+&nbsp;&nbsp;&nbsp; top:0;<br>
+<br>
+&nbsp;&nbsp;&nbsp; left:0;<br>
+<br>
+&nbsp;&nbsp;&nbsp; width:100%;<br>
+<br>
+&nbsp;&nbsp;&nbsp; height:100%;<br>
+<br>
+&nbsp;&nbsp;&nbsp; background:white;<br>
+<br>
+&nbsp;&nbsp;&nbsp; display:none;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+.top{<br>
+<br>
+&nbsp;&nbsp;&nbsp; height:60px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; display:flex;<br>
+<br>
+&nbsp;&nbsp;&nbsp; align-items:center;<br>
+<br>
+&nbsp;&nbsp;&nbsp; gap:20px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; padding:20px;<br>
+<br>
+&nbsp;&nbsp;&nbsp; border-bottom:<br>
+&nbsp;&nbsp;&nbsp; 1px solid #ddd;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+button{<br>
+<br>
+&nbsp;&nbsp;&nbsp; border:none;<br>
+<br>
+&nbsp;&nbsp;&nbsp; background:#eee;<br>
+<br>
+&nbsp;&nbsp;&nbsp; border-radius:50%;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+#content{<br>
+<br>
+&nbsp;&nbsp;&nbsp; padding:20px;<br>
+<br>
+const apps={<br>
+<br>
+<br>
+chat:{<br>
+title:"AI&#32842;&#22825;",<br>
+content:<br>
+`<br>
+&lt;h2&gt;AI&#21161;&#25163;&lt;/h2&gt;<br>
+<br>
+&lt;input id="msg"<br>
+placeholder="&#36755;&#20837;&#28040;&#24687;"&gt;<br>
+<br>
+&lt;button onclick="sendAI()"&gt;<br>
+&#21457;&#36865;<br>
+&lt;/button&gt;<br>
+<br>
+&lt;div id="reply"&gt;&lt;/div&gt;<br>
+<br>
+`<br>
+},<br>
+<br>
+<br>
+<br>
+world:{<br>
+title:"&#19990;&#30028;&#35266;&#35774;&#32622;",<br>
+content:<br>
+`<br>
+&lt;h2&gt;&#25105;&#30340;&#19990;&#30028;&lt;/h2&gt;<br>
+<br>
+&lt;p&gt;<br>
+&#21019;&#24314;&#20320;&#30340;AI&#19990;&#30028;&#35774;&#23450;<br>
+&lt;/p&gt;<br>
+<br>
+&lt;textarea placeholder="&#36755;&#20837;&#19990;&#30028;&#35266;"&gt;&lt;/textarea&gt;<br>
+<br>
+`<br>
+},<br>
+<br>
+<br>
+<br>
+wechat:{<br>
+title:"&#24494;&#20449;&#27169;&#25311;",<br>
+content:<br>
+`<br>
+&lt;h2&gt;&#24494;&#20449;&lt;/h2&gt;<br>
+<br>
+&lt;p&gt;<br>
+&#32852;&#31995;&#20154;&#65306;<br>
+AI&#26379;&#21451;&#12289;&#23567;&#30333;&#12289;&#23567;&#40657;<br>
+&lt;/p&gt;<br>
+<br>
+`<br>
+},<br>
+<br>
+<br>
+<br>
+api:{<br>
+title:"API&#33041;&#31471;",<br>
+content:<br>
+`<br>
+&lt;h2&gt;AI&#26680;&#24515;&lt;/h2&gt;<br>
+<br>
+&lt;p&gt;<br>
+&#27169;&#22411;&#29366;&#24577;&#65306;<br>
+&#26410;&#36830;&#25509;<br>
+&lt;/p&gt;<br>
+<br>
+&lt;button&gt;<br>
+&#36830;&#25509;API<br>
+&lt;/button&gt;<br>
+<br>
+`<br>
+},<br>
+<br>
+<br>
+<br>
+theme:{<br>
+title:"&#32654;&#21270;&#32452;&#20214;",<br>
+content:<br>
+`<br>
+&lt;h2&gt;&#20027;&#39064;&#35774;&#32622;&lt;/h2&gt;<br>
+<br>
+&lt;p&gt;<br>
+&#40657;&#30333;&#27169;&#24335; &#10004;<br>
+&lt;/p&gt;<br>
+<br>
+`<br>
+},<br>
+<br>
+<br>
+<br>
+forum:{<br>
+title:"&#35770;&#22363;",<br>
+content:<br>
+`<br>
+&lt;h2&gt;AI&#31038;&#21306;&lt;/h2&gt;<br>
+<br>
+&lt;p&gt;<br>
+&#26242;&#26080;&#24086;&#23376;<br>
+&lt;/p&gt;<br>
+<br>
+`<br>
+},<br>
+<br>
+<br>
+<br>
+social:{<br>
+title:"&#31038;&#20132;&#20013;&#24515;",<br>
+content:<br>
+`<br>
+&lt;h2&gt;<br>
+&#24494;&#21338; / &#23567;&#32418;&#20070; / X<br>
+&lt;/h2&gt;<br>
+<br>
+`<br>
+},<br>
+<br>
+<br>
+<br>
+secret:{<br>
+title:"&#26263;&#22495;",<br>
+content:<br>
+`<br>
+&lt;h2&gt;<br>
+&#34394;&#25311;&#31192;&#23494;&#21306;&#22495;<br>
+&lt;/h2&gt;<br>
+<br>
+&lt;p&gt;<br>
+&#19990;&#30028;&#35266;&#21095;&#24773;&#20837;&#21475;<br>
+&lt;/p&gt;<br>
+<br>
+`<br>
+}<br>
+<br>
+<br>
+};<br>
+<br>
+<br>
+<br>
+function openApp(name){<br>
+<br>
+let app=apps[name];<br>
+<br>
+<br>
+document.getElementById("window")<br>
+.style.display="block";<br>
+<br>
+<br>
+document.getElementById("title")<br>
+.innerHTML=app.title;<br>
+<br>
+<br>
+document.getElementById("content")<br>
+.innerHTML=app.content;<br>
+<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+function closeApp(){<br>
+<br>
+document.getElementById("window")<br>
+.style.display="none";<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+function sendAI(){<br>
+<br>
+let text=<br>
+document.getElementById("msg").value;<br>
+<br>
+<br>
+document.getElementById("reply")<br>
+.innerHTML=<br>
+`<br>
+&lt;p&gt;<br>
+AI:<br>
+&#27491;&#22312;&#31561;&#24453;API&#25509;&#20837;...<br>
+&lt;/p&gt;<br>
+`;<br>
+<br>
+}<br>
+<br>
+<br>
+<br>
+<br>
+function updateTime(){<br>
+<br>
+let d=new Date();<br>
+<br>
+document.getElementById("time")<br>
+.innerHTML=<br>
+d.toLocaleTimeString()<br>
+.slice(0,5);<br>
+<br>
+}<br>
+<br>
+<br>
+setInterval(updateTime,1000);<br>
+<br>
+updateTime();<br>
+}</div>
+</body>
+</html>
